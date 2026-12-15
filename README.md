@@ -90,18 +90,18 @@ Archived dashboards; scope limited to the summaries linked below.
 
 Operate scheduled transit service in a safety-critical environment. Monitor route conditions, schedule adherence, passenger activity, equipment conditions, and service exceptions. Document required operating and safety information and communicate issues to dispatch, supervisors, and maintenance.
 
-**Capital Metropolitan Transportation Authority — Transit Operator**  
-*2020–2021 · Texas*
+**Capital Metropolitan Transportation Authority — Logistics Coordinator**  
+*April 2020–September 2021 · Austin, Texas*
 
-Operated scheduled transit service, monitored route and schedule conditions, and communicated delays and operating exceptions.
+Coordinated transit service logistics, monitored route and schedule conditions, and communicated delays and operating exceptions.
 
 **PepsiCo — Loading Dock Specialist**  
 *August 2020–March 2021 · concurrent role*
 
 Validated shipment records, loading documentation, and inventory movement and coordinated discrepancy follow-up.
 
-**US Foods — Dispatch / Route Builder**  
-*2020–2022 · Michigan*
+**US Foods — Dispatcher / Route Builder**  
+*January 2016–January 2020 · Buda, Texas*
 
 Coordinated routes, driver assignments, load readiness, delivery priorities, and daily operating exceptions.
 ## Education and credentials
