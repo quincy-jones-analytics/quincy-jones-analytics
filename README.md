@@ -111,14 +111,20 @@ Coordinated routes, driver assignments, load readiness, delivery priorities, and
 
 **B.S. Business Finance** — Western Governors University, in progress (orientation completed October 2026); expected completion March 2027
 
-Six completed certificates and specializations:
+Twelve completed certificates and specializations:
 
 1. Google Advanced Data Analytics
 2. Google Data Analytics
 3. Google Project Management
-4. Google Cybersecurity
-5. IBM IT Scrum Master
-6. Generative AI Automation Specialization
+4. Google IT Support
+5. Google Cybersecurity
+6. IBM IT Scrum Master
+7. Introduction to Agile Development and Scrum
+8. DevOps Essentials
+9. IT Fundamentals for Everyone
+10. Software Engineering Essentials
+11. Data Science Orientation
+12. Generative AI Automation Specialization
 
 Microsoft Cybersecurity Analyst training is in progress and is not included in the completed count.
 
