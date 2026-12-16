@@ -111,7 +111,7 @@ Coordinated routes, driver assignments, load readiness, delivery priorities, and
 
 **B.S. Business Finance** — Western Governors University, in progress (orientation completed October 2026); expected completion March 2027
 
-Fifteen completed certificates and specializations:
+Sixteen completed certificates and specializations:
 Professional certificates and specializations (11):
 
 1. Google Advanced Data Analytics Professional Certificate
