@@ -125,6 +125,7 @@ Professional certificates and specializations (11):
 9. Microsoft Data Analysis with SQL, Excel & Power BI Specialization
 10. Unilever Supply Chain Data Analyst Professional Certificate
 11. Valuation Modeling Specialization — Corporate Finance Institute
+
 Course certificates (5): Introduction to Agile Development and Scrum; Introduction to DevOps; Information Technology (IT) Fundamentals for Everyone; Introduction to Software Engineering; Data Science Orientation.
 
 Microsoft Cybersecurity Analyst training is in progress and is not included in the completed count.
