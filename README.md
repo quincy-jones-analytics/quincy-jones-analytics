@@ -111,20 +111,21 @@ Coordinated routes, driver assignments, load readiness, delivery priorities, and
 
 **B.S. Business Finance** — Western Governors University, in progress (orientation completed October 2026); expected completion March 2027
 
-Twelve completed certificates and specializations:
+Fifteen completed certificates and specializations:
+Professional certificates and specializations (11):
 
-1. Google Advanced Data Analytics
-2. Google Data Analytics
-3. Google Project Management
-4. Google IT Support
-5. Google Cybersecurity
-6. IBM IT Scrum Master
-7. Introduction to Agile Development and Scrum
-8. DevOps Essentials
-9. IT Fundamentals for Everyone
-10. Software Engineering Essentials
-11. Data Science Orientation
-12. Generative AI Automation Specialization
+1. Google Advanced Data Analytics Professional Certificate
+2. Google Data Analytics Professional Certificate
+3. Google Project Management Professional Certificate
+4. Google IT Support Professional Certificate
+5. Google Cybersecurity Professional Certificate
+6. Google Business Intelligence Professional Certificate
+7. IBM IT Scrum Master Professional Certificate
+8. Generative AI Automation Specialization — Vanderbilt University
+9. Microsoft Data Analysis with SQL, Excel & Power BI Specialization
+10. Unilever Supply Chain Data Analyst Professional Certificate
+11. Valuation Modeling Specialization — Corporate Finance Institute
+Course certificates (5): Introduction to Agile Development and Scrum; Introduction to DevOps; Information Technology (IT) Fundamentals for Everyone; Introduction to Software Engineering; Data Science Orientation.
 
 Microsoft Cybersecurity Analyst training is in progress and is not included in the completed count.
 
